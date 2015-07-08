@@ -1,6 +1,6 @@
 # What is a Registered Event Handler?
 
-![](http://librarianshares.com/ids/AddonImages/RegisteredEventHandler.PNG)
+![](http://librarianshares.com/ids/AddonImages/RegisteredEventHandlers.PNG)
 
 # Types of Registered Event Handlers
 
