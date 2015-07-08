@@ -25,9 +25,9 @@ Every Addon needs a config.xml file.  Here is a sample Config.xml file:
 
 
 
-The <Name> tag contains the name of the Addon.
+The ```<Name>``` tag contains the name of the Addon.
 
-The <Author> tag contains the name of the author of the Addon.
+The ```<Author>``` tag contains the name of the author of the Addon.
 
 The <Version> tag contains the version number of the Addon.  
 It is good practice to increment your version number as you make modifications to your Addon and share it.
