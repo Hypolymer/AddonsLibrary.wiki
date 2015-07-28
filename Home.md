@@ -10,11 +10,7 @@ There are four different [Types of Addons](https://github.com/Hypolymer/AddonsLi
 * Error logs appear in C:\Users\username\Documents\ILLiad\Logs\ILLiadClient.txt
 * Refreshed using Manage Addons -> Reset Cache
 
-To see a full Addon, please visit:
-
-Sample Addon Page
-
-or visit:
+To see a full Addon, please visit the [Sample Addon](https://github.com/Hypolymer/AddonsLibrary/wiki/Sample-Addon) page or visit:
 
 https://github.com/Hypolymer/AddonsLibrary/tree/master/FriendsURL
 
