@@ -12,6 +12,10 @@ There are four different [Types of Addons](https://github.com/Hypolymer/AddonsLi
 
 To see a full Addon, please visit:
 
+Sample Addon Page
+
+or visit:
+
 https://github.com/Hypolymer/AddonsLibrary/tree/master/FriendsURL
 
 This has the AddonShell.lua file, and the Config.xml
