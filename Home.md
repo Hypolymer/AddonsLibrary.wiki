@@ -16,3 +16,9 @@ https://github.com/Hypolymer/AddonsLibrary/tree/master/FriendsURL
 
 This has the AddonShell.lua file, and the Config.xml
 
+The "lesson flow" in using this Wiki will be as follows:
+* Lua Code Descriptions
+* Useful Tools/String Modifier
+* Code/Function Examples
+* ILLiad Values
+* Executing Commands
