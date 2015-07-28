@@ -1,4 +1,4 @@
-This Addon was written by [Bill Jones](http://www.geneseo.edu/library/bill-jones) and pulled from https://prometheus.atlas-sys.com/display/ILLiadAddons/DOAJ  
+This Addon was written by [Bill Jones](http://www.geneseo.edu/library/bill-jones) and pulled from:   https://prometheus.atlas-sys.com/display/ILLiadAddons/DOAJ  
 This Addon illustrates how more than one button can be added to the Addon.  I have broken this Addon down into three pieces to 
 
 Settings for the Addon (some local in the .lua file, some in the config.xml file:
@@ -58,8 +58,8 @@ Continuation of the init() function, calling the first function, called SearchIS
     end		 		          
 end
 ```
-Functions of the Addon, called either when:
-1. The Addon is initialized
+Functions of the Addon, called either when:  
+1. The Addon is initialized  
 2. The buttons are clicked in the ribbon of the Addon
 ```
 function SearchISxN()
