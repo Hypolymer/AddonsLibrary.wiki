@@ -1,19 +1,18 @@
+Below is a description of magic characters and patterns used in Lua.  
+Some of the information below was gathered from:  http://www.lua.org/pil/20.2.html
+
+Setting a variable equal to something: =  
+Variables are declared by using the word "local".  
+Example:
 ```
--- Below is a description of magic characters and patterns used in Lua.
--- Some of the information below was gathered from:  http://www.lua.org/pil/20.2.html
-
--- Setting a variable equal to something: =
--- Variables are declared by using the word "local".
--- Example:
-
 local myVariableName = "this can be a string, number, array";
+```
 
-
--- Concatenation (joining characters and strings together: ..
--- Example:
-
+Concatenation (joining characters and strings together: ..  
+Example:
+```
 local myString = "This is " .. "the best string ever.";
-
+```
 
 -- Equality test (is equal to): ==
 -- Example test:
