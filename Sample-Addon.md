@@ -1,6 +1,6 @@
 An ILLiad Addon is based on two files that are stored in a folder that you create in the C:/Program Files (x86)/ILLiad/Addons.  One file is a .lua file and the other is a .xml file.  The .lua file contains the programming part of the Addon and the .xml file contains the configuration for the Addon.
 
-Here is the Sample .lua file:
+Here is the Sample .lua file containing the programming for the Addon:
 
 [Click Here](https://github.com/Hypolymer/AddonsLibrary/blob/master/FriendsURL/AddonShell.lua) to view this file in GitHub.
 ```
