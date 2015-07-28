@@ -1,0 +1,31 @@
+Below is a list of Resources for building ILLiad Addons:
+
+ILLiad Addons Directory:  
+https://prometheus.atlas-sys.com/display/ILLiadAddons/ILLiad+Addons+Directory
+
+ILLiad Addons Technical Overview (Atlas):  
+https://prometheus.atlas-sys.com/display/ILLiadAddons/ILLiad+Addon+Technical+Overview
+
+Objects Overview List(Atlas):  
+https://prometheus.atlas-sys.com/display/ILLiadAddons/Objects
+
+The Programming Language Lua:  
+http://www.lua.org/
+
+Lua Users Wiki:  
+http://lua-users.org/wiki/
+
+Lua Strings Tutorial:  
+http://lua-users.org/wiki/StringsTutorial
+
+String Library Tutorial:  
+http://lua-users.org/wiki/StringLibraryTutorial
+
+Code Project:  
+http://www.codeproject.com/
+
+Stack Overflow:  
+http://stackoverflow.com/
+
+Notepad++ (text editor):  
+http://notepad-plus-plus.org/
