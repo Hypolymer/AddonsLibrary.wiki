@@ -1,5 +1,5 @@
 This method of concatenation makes it easy to break up lines of XML into human readable text.  
-We begin be declaring the variable "cib" (standing for CheckInBorrowing)
+We begin be declaring the variable "cib" (standing for CheckInBorrowing)  
 Each line appends an additional tag and value to the complete XML message.  
 Each line of text begins and ends with a single quote.  
 The semi-colon is only used at the very end when the string is complete.
