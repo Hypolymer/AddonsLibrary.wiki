@@ -47,7 +47,11 @@ The code below is still part of the init() piece, but I am separating this out t
     DOAJForm.RibbonPage:CreateButton("Search Title", GetClientImage("Search32"), "SearchTitle", "DOAJ");
     DOAJForm.RibbonPage:CreateButton("Phrase Search", GetClientImage("Search32"), "SearchPhrase", "DOAJ");
 ```
-Continuation of the init() function, calling the first function, called SearchISxN(), when the Addon is run:
+Continuation of the init() function, calling the first function, named SearchISxN(), when the Addon is run.  What this piece is saying is:  
+1.  If "autosearch" is set to TRUE in the config.xml file, then  
+2.  If "StartwithISxN" is set to TRUE in the config.xml file, then run the function named SearchISxN()  
+3.  If "StartwithISxN" is set to FALSE in the config.xml file, then run the function named SearchTitle()  
+4.  Otherwise, don't do anything
 ```	
     DOAJForm.Form:Show();
             
@@ -60,7 +64,7 @@ Continuation of the init() function, calling the first function, called SearchIS
     end		 		          
 end
 ```
-Functions of the Addon, called either when:  
+The functions of the Addon are below, called either when:  
 1. The Addon is initialized  
 2. The buttons are clicked in the ribbon of the Addon
 ```
