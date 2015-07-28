@@ -1,5 +1,6 @@
 This Addon was written by [Bill Jones](http://www.geneseo.edu/library/bill-jones) and pulled from:  
-https://prometheus.atlas-sys.com/display/ILLiadAddons/DOAJ  
+https://prometheus.atlas-sys.com/display/ILLiadAddons/DOAJ
+
 This Addon illustrates how more than one button can be added to the Addon.  I have broken this Addon down into pieces to highlight different sections, particularly the ribbon containing the buttons.
 
 Settings for the Addon (some local in the .lua file, some in the config.xml file:
