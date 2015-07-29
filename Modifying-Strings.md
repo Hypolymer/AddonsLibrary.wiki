@@ -27,6 +27,8 @@ The third value is what will replace the pattern or character.
 In this example, we are looking at the LoanTitle string and looking for any spaces.  
 Each space will be replaced with a "+" sign.
 
+We can do **iterative modifications** to our strings.
+
 oatdmodstring1a is taking the first modified string and replacing the "/" sign with a space.
 oatdmodstring1b is taking the second modified string and replacing the ":" sign with a space.
 ```
