@@ -1,4 +1,4 @@
-Below is a description of magic characters and patterns used in Lua.  
+Below is a description of patterns and magic characters used in Lua.  
 Some of the information below was gathered from:  http://www.lua.org/pil/20.2.html
 
 **Setting a variable equal to something**: =  
