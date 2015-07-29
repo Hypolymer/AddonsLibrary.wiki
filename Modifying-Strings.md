@@ -29,8 +29,7 @@ Each space will be replaced with a "+" sign.
 
 We can do **iterative modifications** to our strings.
 
-oatdmodstring1a is taking the first modified string and replacing the "/" sign with a space.
-oatdmodstring1b is taking the second modified string and replacing the ":" sign with a space.
+In the example below, we are getting the field value of LoanTitle and replacing spaces within the title to (plus) signs.  Next, the variable "oatdmodstring1a" is taking the first modified string and replacing the "/" sign with a space.  Finally, the variable "oatdmodstring1b" is taking the second modified string and replacing the ":" sign with a space.
 ```
 local oatdmodstring1 = string.gsub(GetFieldValue ("Transaction", "LoanTitle"), " ", "+");
 local oatdmodstring1a = string.gsub(oatdmodstring1, "/", " ");
