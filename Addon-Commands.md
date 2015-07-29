@@ -23,7 +23,7 @@ local currentTN = GetFieldValue("Transaction", "TransactionNumber");
 ExecuteCommand("AddNote", {currentTN, "NCIP Response for BorrowingCheckInItem received successfully"});
 SaveDataSource("Transaction");
 ```
-**Using Popup Windows:**
+**Using Popup Windows:**  
 Include this line within a function to display information in a popup window:  
 ```
 interfaceMngr:ShowMessage("First Line in Quotes - user message.", "Title of popup box");
