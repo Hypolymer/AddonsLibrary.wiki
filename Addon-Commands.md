@@ -56,8 +56,7 @@ Using ~= means "not equal to".  The line below says: If the Author field is not 
 ```
     if Author ~= "" then
 ```
-Here we call the popup message and append the value of Author to the message that is presented to the user.  
-Using ".." is like glue.  We glue our message in quotes with the value of the Author variable.
+Here we call the popup message and append the value of Author to the message that is presented to the user.  Using ".." is like glue.  We glue our message in quotes with the value of the Author variable.
 ```
         interfaceMngr:ShowMessage("The author is" .. Author, "Name of the Author");
 ```
