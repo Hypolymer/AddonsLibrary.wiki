@@ -1,4 +1,4 @@
-Simply put, you can set the layout of your Addon by right clicking in the client browser and manipulating positions.
+You can set the layout of your Addon by right clicking in the ILLiad Client browser and manipulating positions.
 
 The layout can be saved for the Addon.  The layout file should be saved within the Addon's folder.
 
