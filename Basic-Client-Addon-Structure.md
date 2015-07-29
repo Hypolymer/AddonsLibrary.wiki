@@ -30,7 +30,7 @@ AddonNameForm.Form = nil;
 AddonNameForm.Browser = nil;
 AddonNameForm.RibbonPage = nil;
 ```
-Framework for the Addon within the Transaction
+**Framework for the Addon within the Transaction**
 ```
 function Init()
     -- The line below makes this Addon only work on Loan Transactions.
@@ -64,7 +64,7 @@ SearchISxN();
 end
 end
 ```
-Specific functions of the Addon
+**Specific functions of the Addon**
 ```
 function NewURL()
 		AddonNameForm.Browser:Navigate(settings.FriendsURL);
