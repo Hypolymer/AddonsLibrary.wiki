@@ -17,9 +17,8 @@ function Search()
     end
 end
 ```
-**Adding Notes to a Transaction:**
-This code grabs the current transaction number and then adds a note to the transaction.  
-This note can be equal to a string of text, or to a pre-defined variable.  
+**Adding Notes to a Transaction:**  
+This code grabs the current transaction number and then adds a note to the transaction.  This note can be equal to a string of text, or to a pre-defined variable.  
 Example:
 ```
 local currentTN = GetFieldValue("Transaction", "TransactionNumber");
