@@ -1,4 +1,4 @@
-There are many fields in the request that you will want to get information from for your Addon.  
+There are many fields in the ILL request that you will want to get information from for your ILLiad Addon.  
 The table the information is pulled from is usually the Transactions Table.  
 For more information about fields within the Transactions Table, visit:  
 https://prometheus.atlas-sys.com/display/illiad/Key+ILLiad+Data+Tables
