@@ -18,7 +18,7 @@ Every Addon needs a config.xml file.  Here is a sample Config.xml file:
     </Setting>
   </Settings>
   <Files>
-    <File>AddonShell.lua</File>
+    <File>AddonName.lua</File>
   </Files
 </Configuration>
 ```
