@@ -1,12 +1,9 @@
--- You will add this below the Shell in a function.
--- The function below allows you to navigate to a webpage.
-
+**Navigating to a webpage**
 ```
 function Search()
   AddonNameForm.Browser:Navigate("https://www.google.com/");	
 end
 ```
-
 **Using OpenURL Searching**
 Pay close attention to the URL when you search.  Sometimes your search term is included right in the URL.  
 We can take advantage of this by appending the value to the URL.  
