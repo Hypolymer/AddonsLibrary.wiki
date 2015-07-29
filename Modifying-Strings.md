@@ -1,7 +1,8 @@
 There are many ways to modify strings.  
 For more information on Lua strings, please visit http://lua-users.org/wiki/StringsTutorial
 
-Example: Concatenation
+**Concatenation**
+Example:
 ```
 local string1 = "I want to"  
 local string2 = "tell you a story."  
@@ -14,7 +15,11 @@ I want to tell you a story.
 string1 was glued to a space, and that space was glued to string2
 
 
-We can modify strings using string.gsub  
+We can **modify strings** using string.gsub
+Example:
+```
+local modstring = string.gsub(GetFieldValue ("Transaction", "LoanTitle"), " ", "+");
+```  
 The first value is the string.  
 The second value is the pattern or character we are looking for in the string.  
 The third value is what will replace the pattern or character.  
