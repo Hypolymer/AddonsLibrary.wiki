@@ -1,20 +1,20 @@
 Below is a description of magic characters and patterns used in Lua.  
 Some of the information below was gathered from:  http://www.lua.org/pil/20.2.html
 
-Setting a variable equal to something: =  
+**Setting a variable equal to something**: =  
 Variables are declared by using the word "local".  
 Example:
 ```
 local myVariableName = "this can be a string, number, array";
 ```
 
-Concatenation (joining characters and strings together: ..  
+**Concatenation** (joining characters and strings together: ..  
 Example:
 ```
 local myString = "This is " .. "the best string ever.";
 ```
 
-Equality test (is equal to): ==  
+**Equality test** (is equal to): ==  
 Example test:
 ```
 local Author = "Bill Jones";
@@ -27,7 +27,7 @@ else
 end
 ```
 
-Inequality test (is not equal to): ~=  
+**Inequality test** (is not equal to): ~=  
 In this example, we are setting a variable called author to act as a placeholder for LoanAuthor or PhotoArticleAuthor.
 ```
 local transactionType = GetFieldValue("Transaction", "RequestType");
@@ -40,7 +40,7 @@ else
 end
 ```
 
-Magic Characters (These characters have specific functions, but the characters can be escaped by using an escape character.  
+**Magic Characters** (These characters have specific functions, but the characters can be escaped by using an escape character.  
 ( ) . % + - * ? [ ^ $
 
 Escape Characters  
