@@ -56,7 +56,25 @@ if settings.autoSearch then
 SearchISxN();
 end
     end
+-- end
 
+-- function Search()
+	
+	-- local author = "";
+	-- if GetFieldValue("Transaction", "LoanAuthor") ~= "" then	
+		-- author = GetFieldValue("Transaction", "LoanAuthor");
+	-- elseif GetFieldValue("Transaction", "PhotoArticleAuthor") ~= "" then
+		-- author = GetFieldValue("Transaction", "PhotoArticleAuthor");
+	-- end
+		-- AddonNameForm.Browser:Navigate("https://www.google.com/?gws_rd=ssl#q=" .. author);
+		-- interfaceMngr:ShowMessage("The message that appears to the users", "Whatever is on top of the window");
+-- end
+
+-- function SecondFunction()
+-- interfaceMngr:ShowMessage("Did this work?  SecondFunction", "Whatever is on top of the window");
+
+
+-- end
 function NewURL()
 		AddonNameForm.Browser:Navigate(settings.FriendsURL);
 
@@ -85,6 +103,7 @@ function SearchTitle()
 	   AddonNameForm.Browser:Navigate("https://www.google.com/?gws_rd=ssl#q=" .. GetFieldValue("Transaction", "LoanTitle"));
 	end
 end
+
 ```
 
 Here is the .xml file containing the configuration for the Addon:
@@ -94,7 +113,7 @@ Here is the .xml file containing the configuration for the Addon:
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <Name>Addon Name</Name>
+  <Name>AddonName</Name>
   <Author>Put Your Name Here</Author>
   <Version>1.0</Version>
   <Active>true</Active>
@@ -112,7 +131,8 @@ Here is the .xml file containing the configuration for the Addon:
 	</Setting>
   </Settings>
   <Files>
-    <File>AddonShell.lua</File>
+    <File>AddonName.lua</File>
   </Files>
 </Configuration>
+
 ```
