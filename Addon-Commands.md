@@ -5,9 +5,7 @@ function Search()
 end
 ```
 **Using OpenURL Searching**  
-Pay close attention to the URL when you search.  Sometimes your search term is included right in the URL.  
-We can take advantage of this by appending the value to the URL.  
-Using two dots with a space around the dots " .. " is called a concatenation.  This glues strings together.
+Pay close attention to the URL when you search.  Sometimes your search term is included right in the URL.  We can take advantage of this by appending a value to the URL.  Using two dots with a space around the dots " .. " is called a concatenation.  This glues strings together.
 ```
 function Search()
     if GetFieldValue("Transaction", "ISSN") ~= "" then
@@ -33,7 +31,7 @@ interfaceMngr:ShowMessage("First Line in Quotes - user message.", "Title of popu
 The first line in quotes is the message to the user that displays in the center of the dialog window.  
 The second line in quotes is the name/heading of the MessageBox window.
 
-Take a look at the .lua code below.  I will describe what is happening below.
+Take a look at the .lua code below.  I will describe what is happening below this code example.
 ```
 function search()
     local Author = GetFieldValue("Transaction", "Author");
@@ -50,7 +48,7 @@ This function (called "search") could be called at a button press from the ILLia
 ```
 function search()
 ```
-Here we are defining a variable called "Author" and the value of that variable is equal to the Author Field in the Transaction
+Here we are defining a variable named "Author" and the value of that variable is equal to the Author field in the Transaction
 ```    
     local Author = GetFieldValue("Transaction", "Author");
 ```
@@ -66,7 +64,7 @@ Using ".." is like glue.  We glue our message in quotes with the value of the Au
 ```
     else
 ```
-The "else" above means that the Author field was empty.  Below we let the user know that information.
+The "else" above means that the "otherwise, if the Author field was empty, do this."  Below we let the user know that information if the Author field was blank.
 ```
         interfaceMngr:ShowMessage("The author name is not available from the request form", "Insufficient information");
     end
