@@ -18,12 +18,12 @@ This has the AddonShell.lua file, and the Config.xml
 
 The "lesson flow" in using this Wiki will be as follows:
 
-1. Lua Code Descriptions
+1.  Lua Code Descriptions
 
 * [Lua Code Basics](https://github.com/Hypolymer/AddonsLibrary/wiki/Lua-Code-Basics)
 * [Enhanced Concatenation](https://github.com/Hypolymer/AddonsLibrary/wiki/Enhanced-Concatenation)
  
-2. Useful Tools/String Modifier
+2.  Useful Tools/String Modifier
  
 * [Editing and Checking Your Code](https://github.com/Hypolymer/AddonsLibrary/wiki/Editing-and-Checking-Your-Code)
 * [Addon Layout](https://github.com/Hypolymer/AddonsLibrary/wiki/Addon-Layout)
@@ -32,7 +32,7 @@ The "lesson flow" in using this Wiki will be as follows:
 * [Useful Resources](https://github.com/Hypolymer/AddonsLibrary/wiki/Useful-Resources)
 * [Working with the Config](https://github.com/Hypolymer/AddonsLibrary/wiki/Working-with-Config.xml)
 
-3. Code/Function Examples
+3.  Code/Function Examples
 
 * [Addon Commands](https://github.com/Hypolymer/AddonsLibrary/wiki/Addon-Commands)
 * [Submitting Forms Using Buttons](https://github.com/Hypolymer/AddonsLibrary/wiki/Submitting-Forms-Using-Buttons)
