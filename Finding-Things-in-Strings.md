@@ -1,7 +1,7 @@
 String.find is used to identify specific characters or strings within a string or variable.  
 Once the character or string is found, the result is true and code can be executed.
 
-You may want to use this to make sure that you are trying to take action on a character that exists, otherwise your code my crash.
+In some instances, you may want to use this to make sure that you are trying to take action only when a character exists, otherwise your code my crash if you assume that the character does not exist.
 
 Example:
 ```
