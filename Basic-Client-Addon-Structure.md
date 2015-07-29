@@ -1,4 +1,4 @@
-**Addons are magical.  Even magic has structure.**
+**ILLiad Addons are magical.  Even magic has structure.**
 
 The .lua file of an Addon should follow the basic structure of:
 
