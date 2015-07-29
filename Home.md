@@ -7,7 +7,7 @@ There are four different [Types of Addons](https://github.com/Hypolymer/AddonsLi
 **Information you should know about Client Side Addons:**
 * Installed in the ILLiad\Addons directory
 * Run within the Transactions of the Client using a ribbon and buttons
-* Error logs appear in C:\Users\username\Documents\ILLiad\Logs\ILLiadClient.txt
+* Error logs appear in C:\Users\{username}\Documents\ILLiad\Logs\ILLiadClient.txt
 * Refreshed using Manage Addons -> Reset Cache
 
 To see a full Addon, please visit the [Sample Addon](https://github.com/Hypolymer/AddonsLibrary/wiki/Sample-Addon) page or visit:
@@ -17,8 +17,21 @@ https://github.com/Hypolymer/AddonsLibrary/tree/master/FriendsURL
 This has the AddonShell.lua file, and the Config.xml
 
 The "lesson flow" in using this Wiki will be as follows:
-* Lua Code Descriptions
-* Useful Tools/String Modifier
-* Code/Function Examples
+1.  Lua Code Descriptions
+* [Lua Code Basics](https://github.com/Hypolymer/AddonsLibrary/wiki/Lua-Code-Basics)
+* [Enhanced Concatenation](https://github.com/Hypolymer/AddonsLibrary/wiki/Enhanced-Concatenation)
+2.  Useful Tools/String Modifier
+* [Editing and Checking Your Code](https://github.com/Hypolymer/AddonsLibrary/wiki/Editing-and-Checking-Your-Code)
+* [Addon Layout](https://github.com/Hypolymer/AddonsLibrary/wiki/Addon-Layout)
+* [Modifying Strings](https://github.com/Hypolymer/AddonsLibrary/wiki/Modifying-Strings)
+* [Finding Things in Strings](https://github.com/Hypolymer/AddonsLibrary/wiki/Finding-Things-in-Strings)
+* [Useful Resources](https://github.com/Hypolymer/AddonsLibrary/wiki/Useful-Resources)
+* [Working with the Config](https://github.com/Hypolymer/AddonsLibrary/wiki/Working-with-Config.xml)
+3.  Code/Function Examples
+* [Addon Commands](https://github.com/Hypolymer/AddonsLibrary/wiki/Addon-Commands)
+* [Submitting Forms Using Buttons](https://github.com/Hypolymer/AddonsLibrary/wiki/Submitting-Forms-Using-Buttons)
+* [Registered Page Handlers](https://github.com/Hypolymer/AddonsLibrary/wiki/Registered-Page-Handlers)
+* [Getting and Setting Field Values](https://github.com/Hypolymer/AddonsLibrary/wiki/Getting-and-Setting-Field-Values)
+* [Multiple Ribbon Buttons](https://github.com/Hypolymer/AddonsLibrary/wiki/Multiple-Ribbon-Buttons)
 * ILLiad Values
 * Executing Commands
