@@ -18,24 +18,25 @@ This has the AddonShell.lua file, and the Config.xml
 
 The "lesson flow" in using this Wiki will be as follows:
 
-1.  Lua Code Descriptions
+Lua Code Descriptions
 
 * [Lua Code Basics](https://github.com/Hypolymer/AddonsLibrary/wiki/Lua-Code-Basics)
 * [Enhanced Concatenation](https://github.com/Hypolymer/AddonsLibrary/wiki/Enhanced-Concatenation)
- 
-2.  Useful Tools/String Modifier
- 
-* [Editing and Checking Your Code](https://github.com/Hypolymer/AddonsLibrary/wiki/Editing-and-Checking-Your-Code)
-* [Addon Layout](https://github.com/Hypolymer/AddonsLibrary/wiki/Addon-Layout)
-* [Modifying Strings](https://github.com/Hypolymer/AddonsLibrary/wiki/Modifying-Strings)
-* [Finding Things in Strings](https://github.com/Hypolymer/AddonsLibrary/wiki/Finding-Things-in-Strings)
-* [Useful Resources](https://github.com/Hypolymer/AddonsLibrary/wiki/Useful-Resources)
+
+Getting Started
 * [Working with the Config](https://github.com/Hypolymer/AddonsLibrary/wiki/Working-with-Config.xml)
-
-3.  Code/Function Examples
-
+* [Editing and Checking Your Code](https://github.com/Hypolymer/AddonsLibrary/wiki/Editing-and-Checking-Your-Code)
+* [Getting and Setting Field Values](https://github.com/Hypolymer/AddonsLibrary/wiki/Getting-and-Setting-Field-Values)
 * [Addon Commands](https://github.com/Hypolymer/AddonsLibrary/wiki/Addon-Commands)
 * [Submitting Forms Using Buttons](https://github.com/Hypolymer/AddonsLibrary/wiki/Submitting-Forms-Using-Buttons)
 * [Registered Page Handlers](https://github.com/Hypolymer/AddonsLibrary/wiki/Registered-Page-Handlers)
-* [Getting and Setting Field Values](https://github.com/Hypolymer/AddonsLibrary/wiki/Getting-and-Setting-Field-Values)
+
+Useful Tools/String Modifier
+
 * [Multiple Ribbon Buttons](https://github.com/Hypolymer/AddonsLibrary/wiki/Multiple-Ribbon-Buttons)
+* [Addon Layout](https://github.com/Hypolymer/AddonsLibrary/wiki/Addon-Layout)
+* [Modifying Strings](https://github.com/Hypolymer/AddonsLibrary/wiki/Modifying-Strings)
+* [Finding Things in Strings](https://github.com/Hypolymer/AddonsLibrary/wiki/Finding-Things-in-Strings)
+
+We all know it's important to have [Useful Resources](https://github.com/Hypolymer/AddonsLibrary/wiki/Useful-Resources)
+
