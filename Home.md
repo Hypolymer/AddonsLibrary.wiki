@@ -24,6 +24,7 @@ Lua Code Descriptions
 * [Enhanced Concatenation](https://github.com/Hypolymer/AddonsLibrary/wiki/Enhanced-Concatenation)
 
 Getting Started
+* [Basic Client Addon Structure](https://github.com/Hypolymer/AddonsLibrary/wiki/Basic-Client-Addon-Structure)
 * [Working with the Config](https://github.com/Hypolymer/AddonsLibrary/wiki/Working-with-Config.xml)
 * [Editing and Checking Your Code](https://github.com/Hypolymer/AddonsLibrary/wiki/Editing-and-Checking-Your-Code)
 * [Getting and Setting Field Values](https://github.com/Hypolymer/AddonsLibrary/wiki/Getting-and-Setting-Field-Values)
