@@ -2,7 +2,7 @@
 
 This guide was created to help Interlibrary Loan enthusiasts develop ILLiad Client Addons.  This wiki has been divided into code examples to help you understand different types of functions to build enhanced functionality in your Addon.
 
-There are four different [Types of Addons](https://github.com/Hypolymer/AddonsLibrary/wiki/Types-of-Addons).  For this guide, we will be focusing on Client Side Addons.
+There are four different [Types of Addons](https://github.com/Hypolymer/AddonsLibrary/wiki/Types-of-Addons).  For this guide, we will be focusing on ILLiad Client Side Addons.
 
 **Information you should know about ILLiad Client Side Addons:**
 * Installed in the ILLiad\Addons directory
