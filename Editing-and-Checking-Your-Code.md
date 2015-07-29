@@ -1,4 +1,4 @@
-Make sure that you have this option enabled:  "Options -> Enable Debug Logging"
+Make sure that you have this option enabled in ILLiad:  "Options -> Enable Debug Logging"
 
 Make sure after each change, you save your .lua file in your code editor (like Notepad++) and complete the following actions:  
 1.  Open System -> Manage Addons  
