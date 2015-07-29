@@ -14,9 +14,9 @@ To see a full Addon, please visit the [Sample Addon](https://github.com/Hypolyme
 
 https://github.com/Hypolymer/AddonsLibrary/tree/master/FriendsURL
 
-This has the AddonShell.lua file, and the Config.xml
+This has the AddonName.lua file, and the config.xml
 
-The "lesson flow" in using this Wiki will be as follows:
+**The "lesson flow" in using this Wiki will be as follows:**
 
 Lua Code Descriptions
 
