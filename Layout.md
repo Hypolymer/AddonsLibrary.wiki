@@ -4,7 +4,7 @@ The layout can be saved for the Addon.  The layout file should be saved within t
 
 In order to reference to your layout.xml file, you must include the following line:
 ```
-AddonName.Form:LoadLayout("layout.xml");
+AddonName.Form:LoadLayout("my_addon_layout.xml");
 ```
 The line above should appear right before this chunk at the end of your init() function:
 ```
