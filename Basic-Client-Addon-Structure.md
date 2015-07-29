@@ -1,4 +1,4 @@
-Addons are magical.  Even magic has structure.
+**Addons are magical.  Even magic has structure.**
 
 Addons should follow the basic structure of:
 
