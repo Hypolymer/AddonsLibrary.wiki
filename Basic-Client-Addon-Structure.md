@@ -95,6 +95,7 @@ function SearchTitle()
 	end
 end
 ```
-Addons also must contain a config.xml file for specific configuration.  Check out [Working with Config.xml](https://github.com/Hypolymer/AddonsLibrary/wiki/Working-with-Config.xml) to learn more.
+Addons also must contain a config.xml file for specific configuration.  
+Check out [Working with Config.xml](https://github.com/Hypolymer/AddonsLibrary/wiki/Working-with-Config.xml) to learn more.
 
 [Click Here](https://github.com/Hypolymer/AddonsLibrary/wiki/Sample-Addon) if you would like to view the complete Addon with the config.xml file.
