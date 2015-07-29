@@ -2,7 +2,7 @@ An ILLiad Addon is based on two files that are stored in a folder that you creat
 
 Here is the Sample .lua file containing the programming for the Addon:
 
-[Click Here](https://github.com/Hypolymer/AddonsLibrary/blob/master/FriendsURL/AddonShell.lua) to view this file in GitHub.
+[Click Here](https://github.com/Hypolymer/AddonsLibrary/blob/master/FriendsURL/AddonName.lua) to view this file in GitHub.
 ```
 -- About AddonName.lua
 --
