@@ -4,7 +4,7 @@ This guide was created to help Interlibrary Loan enthusiasts develop ILLiad Clie
 
 There are four different [Types of Addons](https://github.com/Hypolymer/AddonsLibrary/wiki/Types-of-Addons).  For this guide, we will be focusing on Client Side Addons.
 
-**Information you should know about Client Side Addons:**
+**Information you should know about ILLiad Client Side Addons:**
 * Installed in the ILLiad\Addons directory
 * Run within the Transactions of the Client using a ribbon and buttons
 * Error logs appear in C:\Users\{username}\Documents\ILLiad\Logs\ILLiadClient.txt
