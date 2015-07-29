@@ -95,3 +95,4 @@ function SearchTitle()
 	end
 end
 ```
+[Click Here](https://github.com/Hypolymer/AddonsLibrary/wiki/Sample-Addon) if you would like to view the complete Addon with the config.xml file.
