@@ -1,4 +1,4 @@
-Every Addon needs a config.xml file.  Here is a sample Config.xml file:
+Every Addon needs a config.xml file.  Here is a sample config.xml file:
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
