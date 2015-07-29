@@ -1,6 +1,6 @@
 **Addons are magical.  Even magic has structure.**
 
-Addons should follow the basic structure of:
+The .lua file of an Addon should follow the basic structure of:
 
 1. Notes for the user
 1. Declaration of settings and global variables
@@ -95,4 +95,6 @@ function SearchTitle()
 	end
 end
 ```
+Addons also must contain a config.xml file for specific configuration.  Check out [Working with Config.xml](https://github.com/Hypolymer/AddonsLibrary/wiki/Working-with-Config.xml) to learn more.
+
 [Click Here](https://github.com/Hypolymer/AddonsLibrary/wiki/Sample-Addon) if you would like to view the complete Addon with the config.xml file.
