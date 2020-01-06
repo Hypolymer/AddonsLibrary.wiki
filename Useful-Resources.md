@@ -29,3 +29,6 @@ http://stackoverflow.com/
 
 Notepad++ (text editor):  
 http://notepad-plus-plus.org/
+
+ILLiad NCIP and Aleph Presentation (ELUNA 2014):  
+https://github.com/Hypolymer/Academic-Presentations/blob/master/2014%20ELUNA%20-%20Managing%20ILLiad%20Transactions%20in%20Aleph%20via%20NCIP%20Interoperability.pdf
