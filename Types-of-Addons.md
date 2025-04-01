@@ -23,5 +23,5 @@
 
 * Installed through Customization manager and saved in a database
 * Run outside of the Client on the server at specific time intervals
-* Error logs appear on the ILLiad Server in C:\ILLiad\Logs\SystemManager.txt
+* Error logs appear on the ILLiad Server in C:\illiad\Logs\SystemManager.txt
 * Refreshed by increasing the version number in the Config window
